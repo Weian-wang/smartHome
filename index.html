@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<title>人才公寓管理 - 首页</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+	<script src="https://cdn.tailwindcss.com"></script>
+	<style>
+		.nav-blur{backdrop-filter:saturate(180%) blur(16px);background:rgba(255,255,255,.75)}
+		.card{box-shadow:0 10px 30px rgba(15,23,42,.08)}
+	</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+	<header class="nav-blur sticky top-0 z-50 border-b border-white/60">
+		<div class="max-w-md mx-auto px-4 py-3 flex items-center justify-between">
+			<div class="text-lg font-semibold">人才公寓管理</div>
+			<div class="flex items-center gap-4 text-slate-600">
+				<i class="fa-regular fa-comment-dots"></i>
+				<i class="fa-solid fa-minus"></i>
+				<i class="fa-regular fa-circle"></i>
+			</div>
+		</div>
+	</header>
+
+	<section class="max-w-md mx-auto px-4 mt-3">
+		<div class="relative">
+			<i class="fa-solid fa-magnifying-glass absolute left-3 top-3.5 text-slate-400"></i>
+			<input placeholder="请输入关键词搜索" class="w-full pl-10 pr-4 py-3 rounded-2xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+		</div>
+		<div class="mt-5 rounded-2xl card relative overflow-hidden">
+			<div id="heroTrack" class="flex w-full h-40 transition-transform duration-500"></div>
+			<div id="heroDots" class="absolute bottom-2 left-0 right-0 flex justify-center gap-2"></div>
+		</div>
+	</section>
+
+	<section class="max-w-md mx-auto px-4 mt-3">
+		<div class="grid grid-cols-2 gap-3 text-center">
+			<div class="bg-white rounded-2xl p-4 card">
+				<i class="fa-solid fa-building text-2xl text-indigo-600"></i>
+				<div class="mt-1 text-slate-500 text-sm">公寓总数</div>
+				<div class="text-lg font-semibold">22</div>
+			</div>
+			<div class="bg-white rounded-2xl p-4 card">
+				<i class="fa-solid fa-house text-2xl text-sky-600"></i>
+				<div class="mt-1 text-slate-500 text-sm">房源总数</div>
+				<div class="text-lg font-semibold">3164</div>
+			</div>
+			<div class="bg-white rounded-2xl p-4 card">
+				<i class="fa-solid fa-bed text-2xl text-amber-600"></i>
+				<div class="mt-1 text-slate-500 text-sm">入住房源</div>
+				<div class="text-lg font-semibold">2397</div>
+			</div>
+			<div class="bg-white rounded-2xl p-4 card">
+				<i class="fa-solid fa-hourglass-half text-2xl text-violet-600"></i>
+				<div class="mt-1 text-slate-500 text-sm">剩余房源</div>
+				<div class="text-lg font-semibold">767</div>
+			</div>
+		</div>
+	</section>
+
+	<main class="max-w-md mx-auto p-4 pb-24">
+		<div class="grid grid-cols-2 gap-4">
+			<a href="apartments.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="公寓信息">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-solid fa-building text-indigo-600"></i><span class="font-semibold">公寓信息</span></div>
+					<p class="text-xs text-slate-500 mt-1">列表、筛选与详情</p>
+				</div>
+			</a>
+
+			<a href="policies.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop" alt="政策资料库">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-regular fa-file-lines text-sky-600"></i><span class="font-semibold">政策资料库</span></div>
+					<p class="text-xs text-slate-500 mt-1">政策汇编与下载</p>
+				</div>
+			</a>
+
+			<a href="news.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1200&auto=format&fit=crop" alt="新闻汇总">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-regular fa-newspaper text-emerald-600"></i><span class="font-semibold">新闻汇总</span></div>
+					<p class="text-xs text-slate-500 mt-1">平台动态与公告</p>
+				</div>
+			</a>
+
+			<a href="map.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1465447142348-e9952c393450?q=80&w=1200&auto=format&fit=crop" alt="地图找房">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-solid fa-map-location-dot text-rose-600"></i><span class="font-semibold">地图找房</span></div>
+					<p class="text-xs text-slate-500 mt-1">按区域与地铁</p>
+				</div>
+			</a>
+
+			<a href="checkin-apply.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?q=80&w=1200&auto=format&fit=crop" alt="入住申请">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-solid fa-key text-amber-600"></i><span class="font-semibold">入住申请</span></div>
+					<p class="text-xs text-slate-500 mt-1">申请、记录与详情</p>
+				</div>
+			</a>
+
+			<a href="repairs-apply.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1512914890250-1f54b9a8aae5?q=80&w=1200&auto=format&fit=crop" alt="报修管理">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-solid fa-screwdriver-wrench text-fuchsia-600"></i><span class="font-semibold">报修管理</span></div>
+					<p class="text-xs text-slate-500 mt-1">申请、记录与详情</p>
+				</div>
+			</a>
+
+			<a href="types.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop" alt="申请类别">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-regular fa-rectangle-list text-indigo-600"></i><span class="font-semibold">申请类别</span></div>
+					<p class="text-xs text-slate-500 mt-1">人才公寓/补贴/酒店</p>
+				</div>
+			</a>
+
+			<a href="profile.html" class="group rounded-2xl overflow-hidden card bg-white">
+				<div class="h-28 overflow-hidden">
+					<img class="w-full h-full object-cover group-hover:scale-105 transition" src="https://images.unsplash.com/photo-1520975922284-9d8a6286e3e9?q=80&w=1000&auto=format&fit=crop" alt="我的">
+				</div>
+				<div class="p-3">
+					<div class="flex items-center gap-2"><i class="fa-regular fa-user text-teal-600"></i><span class="font-semibold">我的</span></div>
+					<p class="text-xs text-slate-500 mt-1">个人资料与认证</p>
+				</div>
+			</a>
+		</div>
+	</main>
+
+	<nav class="nav-blur fixed bottom-0 inset-x-0 border-t border-white/60">
+		<div class="max-w-md mx-auto px-6 py-2 grid grid-cols-3 text-center text-sm text-slate-600">
+			<a href="index.html" class="flex flex-col items-center gap-1 text-indigo-600"><i class="fa-solid fa-house"></i><span>首页</span></a>
+			<a href="news.html" class="flex flex-col items-center gap-1"><i class="fa-regular fa-newspaper"></i><span>新闻</span></a>
+			<a href="profile.html" class="flex flex-col items-center gap-1"><i class="fa-regular fa-user"></i><span>我的</span></a>
+		</div>
+	</nav>
+</body>
+<script>
+// 首页轮播：随机图片 + 自动轮播
+(function(){
+	const imgs=[
+		'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop',
+		'https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop',
+		'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200&auto=format&fit=crop',
+		'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop'
+	];
+	const shuffled=imgs.sort(()=>Math.random()-0.5).slice(0,3);
+	const track=document.getElementById('heroTrack');
+	const dots=document.getElementById('heroDots');
+	if(!track||!dots) return;
+	shuffled.forEach((src,i)=>{
+		const img=document.createElement('img');
+		img.src=src; img.alt='banner';
+		img.className='w-full h-40 object-cover flex-shrink-0';
+		track.appendChild(img);
+		const d=document.createElement('span');
+		d.className='w-2 h-2 rounded-full '+(i===0?'bg-indigo-600':'bg-white/70');
+		dots.appendChild(d);
+	});
+	let idx=0; const total=shuffled.length;
+	function go(n){ idx=n; track.style.transform=`translateX(-${idx*100}%)`; [...dots.children].forEach((el,i)=>{ el.className='w-2 h-2 rounded-full '+(i===idx?'bg-indigo-600':'bg-white/70'); }); }
+	setInterval(()=>{ go((idx+1)%total); }, 3000);
+})();
+</script>
+</html>
+

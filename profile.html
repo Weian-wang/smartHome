@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<title>我的</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+	<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+	<header class="nav-blur sticky top-0 z-50 border-b border-white/60" style="backdrop-filter:saturate(180%) blur(16px);background:rgba(255,255,255,.75);">
+		<div class="max-w-md mx-auto px-4 py-3">
+			<div class="text-lg font-semibold">我的</div>
+		</div>
+	</header>
+
+	<main class="max-w-md mx-auto p-4 pb-24">
+		<section class="bg-white rounded-2xl p-5 shadow flex items-center gap-4">
+			<div class="w-14 h-14 rounded-full bg-slate-100 grid place-content-center text-slate-400">
+				<i class="fa-regular fa-user text-xl"></i>
+			</div>
+			<div class="flex-1">
+				<div class="font-semibold">微信用户</div>
+				<div class="text-sm text-slate-500">15002519419</div>
+			</div>
+			<a href="settings.html" class="text-slate-500"><i class="fa-solid fa-gear"></i></a>
+		</section>
+
+		<section class="mt-4 bg-white rounded-2xl p-2 shadow divide-y">
+			<a href="checkin-records.html" class="flex items-center justify-between p-3">
+				<div class="flex items-center gap-3 text-slate-700"><i class="fa-regular fa-clipboard"></i><span>申请记录</span></div><i class="fa-solid fa-angle-right text-slate-400"></i>
+			</a>
+			<a href="verify.html" class="flex items-center justify-between p-3">
+				<div class="flex items-center gap-3 text-slate-700"><i class="fa-regular fa-id-card"></i><span>实名认证</span></div><i class="fa-solid fa-angle-right text-slate-400"></i>
+			</a>
+			<a href="login.html" class="flex items-center justify-between p-3">
+				<div class="flex items-center gap-3 text-slate-700"><i class="fa-solid fa-right-from-bracket"></i><span>退出登录</span></div><i class="fa-solid fa-angle-right text-slate-400"></i>
+			</a>
+		</section>
+
+		<div class="text-center text-xs text-slate-400 mt-6">技术支持：15238198319</div>
+	</main>
+
+	<nav class="nav-blur fixed bottom-0 inset-x-0 border-t border-white/60">
+		<div class="max-w-md mx-auto px-6 py-2 grid grid-cols-3 text-center text-sm text-slate-600">
+			<a href="index.html" class="flex flex-col items-center gap-1"><i class="fa-solid fa-house"></i><span>首页</span></a>
+			<a href="news.html" class="flex flex-col items-center gap-1"><i class="fa-regular fa-newspaper"></i><span>新闻</span></a>
+			<a href="profile.html" class="flex flex-col items-center gap-1 text-indigo-600"><i class="fa-regular fa-user"></i><span>我的</span></a>
+		</div>
+	</nav>
+</body>
+</html>
+

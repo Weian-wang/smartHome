@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<title>地图找房</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+	<script src="https://cdn.tailwindcss.com"></script>
+	<style>
+		.map-mock{background:linear-gradient(135deg,#e0f2fe,#e9d5ff);}
+	</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+	<header class="nav-blur sticky top-0 z-50 border-b border-white/60" style="backdrop-filter:saturate(180%) blur(16px);background:rgba(255,255,255,.75);">
+		<div class="max-w-md mx-auto px-4 py-3 flex items-center gap-3">
+			<a href="index.html" class="text-slate-700"><i class="fa-solid fa-chevron-left"></i></a>
+			<div class="text-lg font-semibold">地图找房</div>
+		</div>
+	</header>
+
+	<main class="max-w-md mx-auto p-4">
+		<div class="bg-white rounded-2xl p-3 shadow flex items-center gap-2">
+			<div class="flex-1 relative">
+				<i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-slate-400"></i>
+				<input placeholder="搜索区域/地铁/公寓" class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200" />
+			</div>
+			<button class="px-3 py-2 rounded-xl border border-slate-200 text-sm"><i class="fa-solid fa-sliders"></i> 筛选</button>
+		</div>
+
+		<!-- 地图占位（原型） -->
+		<div class="mt-3 h-72 rounded-2xl map-mock grid place-content-center text-slate-500">
+			<div class="text-sm">地图组件占位（原型）</div>
+		</div>
+
+		<!-- 底部弹卡：附近房源 -->
+		<section class="mt-3 bg-white rounded-2xl p-3 shadow">
+			<div class="font-semibold mb-2">附近房源</div>
+			<div class="space-y-2">
+				<a href="apartment-detail.html" class="flex gap-3 items-center">
+					<img class="w-16 h-12 object-cover rounded-xl" src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=300&auto=format&fit=crop" alt="">
+					<div class="flex-1">
+						<div class="text-sm font-medium">科创人才公寓 B 区</div>
+						<div class="text-xs text-slate-500">距您 800m · 余 23</div>
+					</div>
+					<div class="text-indigo-600 text-sm font-semibold">¥1800/月起</div>
+				</a>
+				<a href="apartment-detail.html" class="flex gap-3 items-center">
+					<img class="w-16 h-12 object-cover rounded-xl" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=300&auto=format&fit=crop" alt="">
+					<div class="flex-1">
+						<div class="text-sm font-medium">滨江人才公寓 A 区</div>
+						<div class="text-xs text-slate-500">距您 1.3km · 余 5</div>
+					</div>
+					<div class="text-indigo-600 text-sm font-semibold">¥2000/月起</div>
+				</a>
+			</div>
+		</section>
+	</main>
+</body>
+</html>
+

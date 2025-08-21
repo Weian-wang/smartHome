@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<title>入住申请</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+	<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+	<header class="nav-blur sticky top-0 z-50 border-b border-white/60" style="backdrop-filter:saturate(180%) blur(16px);background:rgba(255,255,255,.75);">
+		<div class="max-w-md mx-auto px-4 py-3 flex items-center gap-3">
+			<a href="index.html" class="text-slate-700"><i class="fa-solid fa-chevron-left"></i></a>
+			<div class="text-lg font-semibold">入住申请</div>
+			<a href="checkin-records.html" class="ml-auto text-sm text-indigo-600">申请记录</a>
+		</div>
+	</header>
+
+	<main class="max-w-md mx-auto p-4 pb-24">
+		<form class="bg-white rounded-2xl p-5 shadow grid grid-cols-1 gap-4" onsubmit="event.preventDefault();toast('申请已提交');setTimeout(()=>location.href='checkin-records.html',800)">
+			<div>
+				<label class="block text-sm text-slate-600 mb-1">申请类别</label>
+				<select class="w-full px-4 py-3 rounded-xl border border-slate-200">
+					<option>人才公寓</option>
+					<option>租房补贴</option>
+					<option>租赁酒店</option>
+				</select>
+			</div>
+			<div>
+				<label class="block text-sm text-slate-600 mb-1">意向公寓</label>
+				<input placeholder="如：世纪凤凰城" class="w-full px-4 py-3 rounded-xl border border-slate-200" />
+			</div>
+			<div class="grid grid-cols-2 gap-3">
+				<div><label class="block text-sm text-slate-600 mb-1">入住人数</label><input type="number" value="1" min="1" class="w-full px-4 py-3 rounded-xl border border-slate-200" /></div>
+				<div><label class="block text-sm text-slate-600 mb-1">预计入住</label><input type="date" class="w-full px-4 py-3 rounded-xl border border-slate-200" /></div>
+			</div>
+			<div class="grid grid-cols-2 gap-3">
+				<div><label class="block text-sm text-slate-600 mb-1">姓名</label><input class="w-full px-4 py-3 rounded-xl border border-slate-200" /></div>
+				<div><label class="block text-sm text-slate-600 mb-1">手机号</label><input type="tel" class="w-full px-4 py-3 rounded-xl border border-slate-200" /></div>
+			</div>
+			<div><label class="block text-sm text-slate-600 mb-1">身份证号</label><input class="w-full px-4 py-3 rounded-xl border border-slate-200" /></div>
+			<div><label class="block text-sm text-slate-600 mb-1">备注</label><textarea rows="3" class="w-full px-4 py-3 rounded-xl border border-slate-200" placeholder="可填写特殊需求"></textarea></div>
+			<button class="mt-2 w-full py-3 rounded-xl bg-indigo-600 text-white font-medium">提交申请</button>
+		</form>
+	</main>
+
+	<div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-24 px-4 py-2 rounded-full bg黑/70 text-white text-sm opacity-0 pointer-events-none transition">操作成功</div>
+	<script>
+		function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.style.opacity=1; setTimeout(()=>t.style.opacity=0,1200); }
+	</script>
+</body>
+</html>
+

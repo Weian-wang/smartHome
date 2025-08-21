@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+	<title>登录 - 人才公寓管理</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+	<script src="https://cdn.tailwindcss.com"></script>
+	<style>.nav-blur{backdrop-filter:saturate(180%) blur(16px);background:rgba(255,255,255,.75)}</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+	<header class="sticky top-0 z-50 nav-blur border-b border-white/60">
+		<div class="max-w-md mx-auto px-4 py-3 flex items-center gap-3">
+			<a href="index.html" class="text-slate-700"><i class="fa-solid fa-chevron-left"></i></a>
+			<div class="text-lg font-semibold">登录</div>
+		</div>
+	</header>
+
+	<main class="max-w-md mx-auto p-6">
+		<div class="bg-white rounded-2xl p-6 shadow">
+			<form onsubmit="event.preventDefault();toast('登录成功');setTimeout(()=>location.href='index.html',800)">
+				<label class="block text-sm text-slate-600 mb-1">手机号</label>
+				<input type="tel" required placeholder="请输入手机号" class="w-full mb-4 px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+				<label class="block text-sm text-slate-600 mb-1">密码</label>
+				<input type="password" required placeholder="请输入密码" class="w-full mb-2 px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+				<div class="flex items-center justify-between text-sm">
+					<label class="inline-flex items-center gap-2"><input type="checkbox" class="rounded" /> 记住我</label>
+					<a class="text-indigo-600" href="#">忘记密码</a>
+				</div>
+				<button class="mt-5 w-full py-3 rounded-xl bg-indigo-600 text-white font-medium">登录</button>
+			</form>
+			<p class="text-center text-sm text-slate-500 mt-4">还没有账号？<a class="text-indigo-600" href="register.html">去注册</a></p>
+		</div>
+	</main>
+
+	<div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-24 px-4 py-2 rounded-full bg-black/70 text-white text-sm opacity-0 pointer-events-none transition">操作成功</div>
+	<script>
+		function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.style.opacity=1; setTimeout(()=>t.style.opacity=0,1200); }
+	</script>
+</body>
+</html>
+
